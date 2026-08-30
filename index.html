@@ -1,93 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NetSentinel network intrusion detection system demo dashboard">
-  <title>NetSentinel | NIDS Dashboard</title>
-  <link rel="icon" href="data:,">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="brand">
-        <span class="brand-mark"><span></span><span></span><span></span></span>
-        <span>Net<span>Sentinel</span></span>
-      </div>
-      <div class="demo-pill"><span class="pulse-dot"></span> DEMO / SIMULATION</div>
-      <nav class="nav-groups" aria-label="Primary navigation">
-        <p class="nav-label">Monitor</p>
-        <a class="nav-item active" href="#dashboard"><span class="nav-icon">⌂</span>Dashboard</a>
-        <a class="nav-item" href="#traffic"><span class="nav-icon">⌁</span>Live Traffic</a>
-        <a class="nav-item" href="#alerts"><span class="nav-icon">!</span>Intrusion Alerts <span class="nav-count" id="navAlertCount">5</span></a>
-        <p class="nav-label nav-label-spaced">Manage</p>
-        <a class="nav-item" href="#rules"><span class="nav-icon">◈</span>Detection Rules</a>
-        <a class="nav-item" href="#response"><span class="nav-icon">↗</span>Response Actions</a>
-        <a class="nav-item" href="#reports"><span class="nav-icon">▤</span>Reports</a>
-      </nav>
-      <div class="sidebar-bottom">
-        <a class="nav-item" href="#settings"><span class="nav-icon">⚙</span>Settings</a>
-        <div class="profile" id="profileArea" role="button" tabindex="0" aria-label="Edit profile">
-          <div class="avatar">AD</div>
-          <div><strong id="profileUsername">Alex Doe</strong><small>Security analyst</small></div>
-          <button class="profile-edit" id="editProfileButton" aria-label="Edit username">Edit</button>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhishShield</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand" aria-label="PhishShield home">
+          <div class="logo">P</div>
+          <span>PhishShield</span>
         </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#overview">Overview</a>
+          <a href="#training">Training</a>
+          <a href="#resources">Resources</a>
+        </nav>
       </div>
-    </aside>
+    </header>
 
-    <main class="main-content" id="dashboard">
-      <header class="topbar">
-        <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation">☰</button>
-        <div class="page-heading">
-          <div class="breadcrumb">SECURITY CENTER <span>/</span> OVERVIEW</div>
-          <h1>Network Intrusion Detection System</h1>
+    <main>
+      <section class="hero" id="overview">
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Cybersecurity Awareness</p>
+            <h1>Learn to spot phishing before it spots you.</h1>
+            <p class="hero-text">
+              Build practical habits to recognize scams, suspicious emails, and
+              deceptive links before they become a threat.
+            </p>
+            <button class="primary-btn" type="button">Start Training</button>
+          </div>
+
+          <div class="hero-panel" aria-label="Training overview card">
+            <div class="panel-card">
+              <span class="panel-label">Weekly Progress</span>
+              <strong>72%</strong>
+              <small>Threat awareness score</small>
+            </div>
+          </div>
         </div>
-        <div class="topbar-actions">
-          <div class="system-online"><span class="status-dot"></span><span><small>System status</small><strong>ONLINE</strong></span></div>
-          <div class="scan-time"><small>Last scan</small><strong id="lastScan">Just now</strong></div>
-          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search alerts, IPs..." aria-label="Search alerts"></label>
-          <button class="icon-button notification-button" id="notificationButton" aria-label="View notifications">♧<span class="notification-dot"></span></button>
+      </section>
+
+      <section class="training" id="training">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Training Modules</p>
+            <h2>Protect yourself with focused lessons</h2>
+          </div>
+
+          <div class="module-grid">
+            <article class="module-card">
+              <span class="module-tag">Module 1</span>
+              <h3>Email Red Flags</h3>
+              <p>Identify urgency, spoofed senders, and suspicious requests.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-tag">Module 2</span>
+              <h3>Fake Links</h3>
+              <p>Learn how to inspect URLs and avoid deceptive redirects.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-tag">Module 3</span>
+              <h3>Attachment Safety</h3>
+              <p>Spot risky files and understand when to stop and verify.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-tag">Module 4</span>
+              <h3>Social Engineering</h3>
+              <p>Recognize manipulation tactics used to exploit trust.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-tag">Module 5</span>
+              <h3>SMS & Voice Scams</h3>
+              <p>Protect against smishing, vishing, and impersonation calls.</p>
+            </article>
+
+            <article class="module-card">
+              <span class="module-tag">Module 6</span>
+              <h3>Reporting & Response</h3>
+              <p>Know what to do when you see a phishing attempt.</p>
+            </article>
+          </div>
         </div>
-      </header>
-
-      <div class="content-wrap">
-        <section class="welcome-row">
-          <div><p class="eyebrow">THURSDAY, AUGUST 26, 2026</p><h2>Good morning, <span id="welcomeUsername">Alex</span> <span class="wave">✦</span></h2><p class="muted">Here’s what’s happening across your monitored network.</p></div>
-          <div class="monitor-controls"><button class="primary-button" id="startMonitorButton"><span class="button-symbol">▶</span> Start monitoring</button><button class="outline-button" id="stopMonitorButton" disabled><span>■</span> Stop monitoring</button></div>
-        </section>
-
-        <section class="summary-grid" aria-label="Network summary">
-          <article class="metric-card accent-card"><div class="metric-top"><span>Total packets</span><span class="metric-icon violet">⌁</span></div><strong class="metric-value" id="packetsMetric">1,248,392</strong><div class="metric-foot positive">↗ <span id="packetsDelta">12.8%</span><small>vs last hour</small></div><div class="sparkline spark-violet"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-          <article class="metric-card"><div class="metric-top"><span>Suspicious packets</span><span class="metric-icon amber">⌁</span></div><strong class="metric-value" id="suspiciousMetric">3,842</strong><div class="metric-foot warning">↗ <span>4.2%</span><small>vs last hour</small></div><div class="sparkline spark-amber"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-          <article class="metric-card"><div class="metric-top"><span>Active threats</span><span class="metric-icon red">!</span></div><strong class="metric-value" id="threatsMetric">07</strong><div class="metric-foot danger">↗ <span>2 new</span><small>in the last hour</small></div><div class="sparkline spark-red"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-          <article class="metric-card"><div class="metric-top"><span>Blocked IPs</span><span class="metric-icon green">⌑</span></div><strong class="metric-value" id="blockedMetric">24</strong><div class="metric-foot neutral">→ <span>0.0%</span><small>vs last hour</small></div><div class="sparkline spark-green"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
-        </section>
-
-        <section class="section-grid traffic-alerts" id="traffic">
-          <article class="panel traffic-panel"><div class="panel-heading"><div><p class="eyebrow">NETWORK ACTIVITY</p><h3>Live network traffic</h3></div><div class="chart-legend"><span><i class="legend-line"></i> Packets / sec</span><span class="live-tag"><i></i> LIVE</span></div></div><div class="chart-meta"><strong id="chartCurrent">8,432</strong><span>packets / sec</span><span class="chart-up">↗ 18.4%</span></div><div class="chart-wrap"><div class="y-axis"><span>12k</span><span>9k</span><span>6k</span><span>3k</span><span>0</span></div><canvas id="trafficChart" aria-label="Simulated network traffic graph"></canvas><div class="x-axis"><span>10:00</span><span>10:15</span><span>10:30</span><span>10:45</span><span>11:00</span><span>11:15</span><span>11:30</span><span>11:45</span></div></div><p class="chart-caption"><span class="info-mark">i</span> Traffic shown is simulated demo data, not a real packet capture.</p></article>
-          <article class="panel monitoring-panel" id="response"><div class="panel-heading"><div><p class="eyebrow">SYSTEM HEALTH</p><h3>System monitoring</h3></div><span class="health-ring">✓</span></div><div class="health-status"><span class="status-dot"></span><strong>All systems operational</strong></div><div class="health-list"><div><span>IDS engine</span><strong class="green-text">Running</strong></div><div><span>Monitoring status</span><strong id="monitorStatus">Paused</strong></div><div><span>Rules loaded</span><strong id="rulesLoaded">24 / 24</strong></div><div><span>Last event</span><strong id="lastEvent">2 min ago</strong></div><div><span>Packets analyzed</span><strong id="analyzedPackets">1.24M</strong></div></div><button class="outline-button full-width" id="viewLogsButton">View system logs <span>→</span></button></article>
-        </section>
-
-        <section class="panel ids-engine-panel" id="ids-engine"><div class="panel-heading"><div><p class="eyebrow">INTEGRATION READY</p><h3>IDS Engine <span class="engine-badge">DEMO</span></h3></div><span class="engine-name">Suricata / Snort</span></div><p class="engine-caption">Future engine events can be normalized from JSON without changing the dashboard. No live engine connection is active.</p><div class="engine-stats"><div><span>Engine status</span><strong class="green-text" id="engineStatus">Ready for adapter</strong></div><div><span>Rules loaded</span><strong id="engineRulesLoaded">24</strong></div><div><span>Events detected</span><strong id="engineEventsDetected">5</strong></div><div><span>Last event</span><strong id="engineLastEvent">11:42:08</strong></div></div><p class="chart-caption"><span class="info-mark">i</span> The sample contract is available in <strong>ids-events.json</strong>; DEMO/SIMULATION data remains the active source.</p></section>
-
-        <section class="panel settings-panel" id="settings"><div class="panel-heading"><div><p class="eyebrow">WORKSPACE PREFERENCES</p><h3>Settings</h3></div><span class="settings-status" id="settingsStatus">Saved locally</span></div><form id="settingsForm"><div class="settings-grid"><label><span>Username</span><input id="usernameInput" name="username" type="text" maxlength="40" required></label><label><span>Email</span><input id="emailInput" name="email" type="email" maxlength="120" required></label></div><div class="settings-options"><label class="setting-toggle"><span><strong>Notifications</strong><small>Show action and security event notifications</small></span><input id="notificationsToggle" type="checkbox"><span class="slider"></span></label><label class="setting-toggle"><span><strong>Auto-start monitoring</strong><small>Start demo monitoring when the dashboard loads</small></span><input id="autoStartToggle" type="checkbox"><span class="slider"></span></label></div><button class="primary-button" type="submit">Save settings</button></form></section>
-
-        <section class="panel alerts-panel" id="alerts"><div class="panel-heading alerts-heading"><div><p class="eyebrow">THREAT DETECTION</p><h3>Intrusion alerts <span class="heading-count" id="alertCount">5 alerts</span></h3></div><div class="filter-group"><label><span>Severity</span><select id="severityFilter"><option value="all">All severities</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option></select></label><label><span>Status</span><select id="statusFilter"><option value="all">All statuses</option><option value="Detected">Detected</option><option value="Blocked">Blocked</option><option value="Dismissed">Dismissed</option></select></label></div></div><div class="table-scroll"><table><thead><tr><th>Timestamp</th><th>Source IP</th><th>Destination IP</th><th>Attack type</th><th>Severity</th><th>Status</th><th>Action</th></tr></thead><tbody id="alertsBody"></tbody></table></div><div class="empty-state" id="emptyState" hidden>No alerts match your current filters.</div></section>
-
-        <section class="section-grid bottom-grid"><article class="panel rules-panel" id="rules"><div class="panel-heading"><div><p class="eyebrow">POLICY ENGINE</p><h3>Detection rules</h3></div><button class="text-button" id="manageRulesButton">Manage rules <span>→</span></button></div><div class="rules-list" id="rulesList"></div></article><article class="panel report-panel" id="reports"><div class="report-art"><span>▤</span><i></i><i></i><i></i></div><p class="eyebrow">EXPORT CENTER</p><h3>Security reports</h3><p class="muted">Generate a snapshot of the alerts currently displayed for your records.</p><button class="primary-button" id="reportButton"><span>↓</span> Generate report</button><span class="report-note">Downloads as a .csv file</span></article></section>
-        <footer><span>NetSentinel v1.0</span><span><span class="status-dot"></span> Demo environment · No live network connection</span></footer>
-      </div>
+      </section>
     </main>
-  </div>
 
-  <div class="notification-panel" id="notificationPanel" hidden><div class="notification-panel-heading"><strong>Notifications</strong><button id="closeNotifications" aria-label="Close notifications">×</button></div><div id="notificationList"></div></div>
-  <div class="modal-backdrop" id="profileModalBackdrop" hidden><section class="modal profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle"><button class="modal-close" id="profileModalClose" aria-label="Close profile editor">×</button><p class="eyebrow">PROFILE SETTINGS</p><h2 id="profileModalTitle">Edit profile</h2><form id="profileForm"><label class="modal-field"><span>Username</span><input id="profileUsernameInput" type="text" maxlength="40" required></label><label class="modal-field"><span>Email</span><input id="profileEmailInput" type="email" maxlength="120" required></label><div class="modal-actions"><button class="outline-button" type="button" id="profileCancelButton">Cancel</button><button class="primary-button" type="submit">Save</button></div></form></section></div>
-  <div class="toast" id="toast" role="status"><span class="toast-icon">✓</span><span id="toastMessage">IP successfully blocked</span></div>
-  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close threat details">×</button><p class="eyebrow">THREAT DETAILS</p><h2 id="modalTitle">Port Scan</h2><div class="modal-badges"><span class="severity-badge high" id="modalSeverity">High</span><span class="status-badge detected" id="modalStatus">Detected</span></div><div class="detail-grid" id="detailGrid"></div><div class="recommendation"><span>✦</span><div><strong>Recommended action</strong><p id="modalRecommendation">Block the source IP and review related events.</p></div></div></section></div>
-  <script src="script.js"></script>
-</body>
+    <footer class="site-footer" id="resources">
+      <div class="container footer-inner">
+        <p>© 2026 PhishShield</p>
+        <p>Stay alert. Stay protected.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
 </html>
