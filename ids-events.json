@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-08-26T11:42:08.000Z",
+    "src_ip": "185.220.101.42",
+    "dest_ip": "10.0.0.24",
+    "src_port": 51432,
+    "dest_port": 22,
+    "protocol": "TCP",
+    "signature": "ET SCAN Potential SSH Scan",
+    "severity": 2,
+    "action": "alert"
+  },
+  {
+    "timestamp": "2026-08-26T11:39:51.000Z",
+    "src_ip": "45.33.32.156",
+    "dest_ip": "10.0.0.18",
+    "src_port": 43810,
+    "dest_port": 22,
+    "protocol": "TCP",
+    "signature": "ET WEB_SERVER Possible Brute Force Attempt",
+    "severity": 1,
+    "action": "alert"
+  },
+  {
+    "timestamp": "2026-08-26T11:36:17.000Z",
+    "src_ip": "91.240.118.172",
+    "dest_ip": "10.0.0.31",
+    "src_port": 39204,
+    "dest_port": 443,
+    "protocol": "TCP",
+    "signature": "ET WEB_SERVER SQL Injection Attempt",
+    "severity": 2,
+    "action": "blocked"
+  }
+]
